@@ -1,0 +1,39 @@
+# OpenSCAD
+*.stl
+*.amf
+*.3mf
+*.dxf
+*.svg
+!designs/**/*.stl
+
+# FreeCAD
+*.FCStd1
+*.FCBak
+*~
+
+# Python build123d
+__pycache__/
+*.pyc
+*.step
+*.stp
+
+# Slicers
+*.gcode
+*.bgcode
+
+# Output directory (generated files)
+output/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
